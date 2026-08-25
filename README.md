@@ -39,10 +39,6 @@ inferred from the number of dataset subfolders) on `256×256` RGB images.
   - `ColorJitter(brightness=0.2, contrast=0.2, saturation=0.2)`
   - Normalize `mean=(0.5,0.5,0.5)`, `std=(0.5,0.5,0.5)`
 
-> ⚠️ The dataset is **not** included in this repo (large size + already
-> public on Kaggle). See [How to reproduce](#5-how-to-reproduce) to
-> download it.
-
 ## 3. Model Architecture
 
 A lightweight CNN built on **Depthwise Separable Convolutions** (as in
@@ -139,29 +135,11 @@ Per-class breakdown (validation set, 1,356 images):
   class pair that gets confused, and next steps — e.g. more
   augmentation targeted at Class01, longer training, architecture
   tweaks.)*
-
+  
 ## 8. References
 
 - Howard, A. et al. — *MobileNets: Efficient Convolutional Neural Networks
   for Mobile Vision Applications*
 - He, K. et al. — *Deep Residual Learning for Image Recognition* (ResNet)
 
-## Repository Structure
 
-```
-image-classification-research/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── src/
-│   ├── train.py
-│   └── analyze_dataset.py
-├── results/
-│   ├── loss_curve.png
-│   ├── accuracy_curve.png
-│   ├── confusion_matrix_train.png
-│   └── confusion_matrix_val.png
-├── assets/
-│   └── architecture.png
-└── docs/            (optional: pdf/docx report if available)
-```
